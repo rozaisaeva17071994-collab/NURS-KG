@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110d">
+  <meta name="description" content="NURS SHOP — Free Fire алмаз жана ваучер заказдары.">
+  <title>NURS SHOP — Free Fire Shop</title>
+  <style>
+    :root{--bg:#06100c;--panel:#0c1b14;--panel2:#10251a;--green:#35ef8b;--green2:#16b968;--text:#effff5;--muted:#a5b9ad;--line:#1e3a2b;--danger:#ffcc75}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#17462d 0,#07130d 45%,#040906 100%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+    .wrap{width:min(1080px,92%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}.brand{font-weight:950;letter-spacing:1.5px;font-size:22px}.brand span{color:var(--green)}.tag{font-size:12px;color:var(--green);border:1px solid #236541;border-radius:99px;padding:7px 11px}
+    .hero{padding:42px 0 26px;text-align:center}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(34px,7vw,62px);line-height:1.02;margin:12px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:560px;margin:0 auto;line-height:1.6}
+    .notice{margin:24px auto 0;max-width:680px;background:#10251a;border:1px solid #25583a;border-radius:14px;padding:12px 15px;color:#d9f7e4;font-size:13px}
+    .section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 14px}.section-title h2{margin:0;font-size:22px}.section-title small{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.item{background:linear-gradient(145deg,#102319,#09150f);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 35px #0005}.gem{font-size:30px}.item h3{margin:8px 0 4px;font-size:17px}.item p{margin:0;color:var(--muted);font-size:13px}.price{font-size:25px;font-weight:900;color:var(--green);margin:16px 0 12px}.btn{border:0;border-radius:11px;padding:12px 16px;background:var(--green);color:#03200f;font-weight:900;cursor:pointer;width:100%;font-size:14px}.btn:hover{filter:brightness(1.06)}.btn.secondary{background:#173a27;color:#dfffea;border:1px solid #2c6844}
+    .panel{margin:22px 0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.panel h2{margin:0 0 14px}.field{display:grid;gap:7px;margin:12px 0}.field label{font-size:13px;color:#c9ded0}.field input,.field select{width:100%;padding:13px 14px;background:#06100b;color:var(--text);border:1px solid #2a4936;border-radius:10px;font:inherit;outline:none}.field input:focus,.field select:focus{border-color:var(--green)}
+    .hint{font-size:12px;color:var(--muted);line-height:1.5}.paylinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}.paylinks a{display:block;text-decoration:none}
+    .footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 36px}.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.dialog{width:min(480px,100%);background:#0b1b12;border:1px solid #2b6541;border-radius:18px;padding:20px;max-height:90vh;overflow:auto}.dialog h2{margin:0 0 8px}.close{float:right;background:#193624;color:white;border:0;border-radius:8px;padding:7px 10px;cursor:pointer}.status{font-size:13px;color:var(--danger);line-height:1.5;margin-top:12px}
+    @media(max-width:560px){.top{padding:15px 0}.hero{padding:32px 0 20px}.section-title{align-items:start;flex-direction:column}.panel{padding:16px}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <div class="brand">NURS <span>SHOP</span></div>
+    <div class="tag">FREE FIRE STORE</div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">FAST • SIMPLE • CONVENIENT</div>
+      <h1>ОЮНГА КЕРЕКТҮҮСҮН<br><span>ТАНДА!</span></h1>
+      <p>Free Fire алмаз жана ваучер заказдары үчүн NURS SHOP. Пакетти тандап, оюн ID'иңди киргиз.</p>
+      <div class="notice">Бул азырынча сайттын баштапкы версиясы. Заказ автоматтык жөнөтүлбөйт жана төлөм автоматтык текшерилбейт.</div>
+    </section>
+
+    <section>
+      <div class="section-title"><h2>💎 Алмаз пакеттер</h2><small>Баалар сом менен</small></div>
+      <div class="grid">
+        <article class="item"><div class="gem">💎</div><h3>100 + 10 алмаз</h3><p>Free Fire алмаз пакети</p><div class="price">77 сом</div><button class="btn" onclick="choose('100 + 10 алмаз',77)">Заказ берүү</button></article>
+        <article class="item"><div class="gem">💎</div><h3>310 + 31 алмаз</h3><p>Free Fire алмаз пакети</p><div class="price">231 сом</div><button class="btn" onclick="choose('310 + 31 алмаз',231)">Заказ берүү</button></article>
+        <article class="item"><div class="gem">💎</div><h3>520 + 52 алмаз</h3><p>Free Fire алмаз пакети</p><div class="price">374 сом</div><button class="btn" onclick="choose('520 + 52 алмаз',374)">Заказ берүү</button></article>
+        <article class="item"><div class="gem">💎</div><h3>1060 + 106 алмаз</h3><p>Free Fire алмаз пакети</p><div class="price">748 сом</div><button class="btn" onclick="choose('1060 + 106 алмаз',748)">Заказ берүү</button></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><h2>🎟️ Ваучерлер</h2><small>Кошумча пакеттер</small></div>
+      <div class="grid">
+        <article class="item"><div class="gem">🎟️</div><h3>Lite ваучер</h3><p>Ваучер пакети</p><div class="price">37 сом</div><button class="btn" onclick="choose('Lite ваучер',37)">Заказ берүү</button></article>
+        <article class="item"><div class="gem">🎟️</div><h3>1 жумалык ваучер</h3><p>Ваучер пакети</p><div class="price">151 сом</div><button class="btn" onclick="choose('1 жумалык ваучер',151)">Заказ берүү</button></article>
+        <article class="item"><div class="gem">🎟️</div><h3>1 айлык ваучер</h3><p>Ваучер пакети</p><div class="price">539 сом</div><button class="btn" onclick="choose('1 айлык ваучер',539)">Заказ берүү</button></article>
+      </div>
+    </section>
+
+    <section class="panel" id="order">
+      <h2>📦 Заказ маалыматы</h2>
+      <div class="field"><label for="player">Free Fire Player ID</label><input id="player" inputmode="numeric" placeholder="Оюн ID'иңди жаз"></div>
+      <div class="field"><label for="selected">Тандалган пакет</label><input id="selected" readonly placeholder="Жогорудан пакет танда"></div>
+      <div class="field"><label for="amount">Төлөм суммасы</label><input id="amount" readonly placeholder="Сумма автоматтык чыгат"></div>
+      <button class="btn" onclick="showPayment()">Төлөм ыкмаларын көрүү</button>
+      <p class="hint">ID туура экенин текшер. Башка адамдын аккаунтунун маалыматын уруксатсыз колдонбо.</p>
+    </section>
+
+    <section class="panel">
+      <h2>🏦 Төлөм жөнүндө</h2>
+      <p class="hint">Төмөнкү шилтемелер мурда берилген белгилүү суммаларга тиешелүү. Алардын суммасын текшерип туруп гана төлө. Башка суммадагы пакетке QR азырынча кошулган эмес.</p>
+      <div class="paylinks">
+        <a href="https://24.kompanion.kg/qr/#0002010102115404770032550015qr.kompanion.kg010410051012996551141992120212130212330401005303417520460125909KOMPANION3414MUNIRAKHON+ZH.63048FDF" target="_blank" rel="noopener"><button class="btn secondary">77 сом QR ачуу</button></a>
+        <a href="https://24.kompanion.kg/qr/#00020101021154052310032550015qr.kompanion.kg010410051012996551141992120212130212330401005303417520460125909KOMPANION3414MUNIRAKHON+ZH.63043026" target="_blank" rel="noopener"><button class="btn secondary">231 сом QR ачуу</button></a>
+        <a href="https://24.kompanion.kg/qr/#0002010102115404370032550015qr.kompanion.kg010410051012996551141992120212130212330401005303417520460125909KOMPANION3414MUNIRAKHON+ZH.6304C3A9" target="_blank" rel="noopener"><button class="btn secondary">37 сом QR ачуу</button></a>
+        <a href="https://24.kompanion.kg/qr/#00020101021154057480032550015qr.kompanion.kg010410051012996551141992120212130212330401005303417520460125909KOMPANION3414MUNIRAKHON+ZH.630448D2" target="_blank" rel="noopener"><button class="btn secondary">748 сом QR ачуу</button></a>
+      </div>
+      <p class="status">Маанилүү: 37 сомдук QR — 374 сом эмес. 374, 151 жана 539 сом үчүн туура QR шилтемелери кошула элек.</p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">© <span id="year"></span> NURS SHOP • Free Fire Shop</footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="dialog">
+      <button class="close" onclick="closeModal()">Жабуу ✕</button>
+      <h2 id="modalTitle">Төлөм</h2>
+      <p id="modalText" class="hint"></p>
+      <p class="status">Бул версияда төлөмдү сайт автоматтык текшербейт. Төлөгөндөн кийин администратор менен өзүнчө байланышып, төлөмдү ырастат.</p>
+      <button class="btn secondary" style="margin-top:14px" onclick="closeModal()">Түшүндүм</button>
+    </div>
+  </div>
+
+  <script>
+    const selected = document.getElementById('selected');
+    const amount = document.getElementById('amount');
+    function choose(name, price){
+      selected.value = name;
+      amount.value = price + ' сом';
+      document.getElementById('order').scrollIntoView({behavior:'smooth'});
+    }
+    function showPayment(){
+      const id = document.getElementById('player').value.trim();
+      if(!id){ alert('Алгач Free Fire Player ID киргиз.'); return; }
+      if(!selected.value){ alert('Алгач пакет танда.'); return; }
+      document.getElementById('modalText').textContent =
+        'Player ID: ' + id + ' • Пакет: ' + selected.value + ' • Сумма: ' + amount.value +
+        '. Төлөм шилтемеси пакеттин так суммасына дал келерин текшер.';
+      document.getElementById('modal').classList.add('show');
+    }
+    function closeModal(){ document.getElementById('modal').classList.remove('show'); }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
